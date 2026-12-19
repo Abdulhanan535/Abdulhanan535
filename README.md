@@ -7,7 +7,7 @@
 **Abdul Hanan — CS hobbyist. I build small things and try to finish them.**
 
 ![currently](https://img.shields.io/badge/now-CareSync-2E7D32?style=for-the-badge)
-![stack](https://img.shields.io/badge/stack-Flutter%20%7C%20Firebase%20%7C%20Python-0F6CBD?style=for-the-badge)
+![stack](https://img.shields.io/badge/stack-C%2B%2B%20%7C%20Java%20%7C%20C%23-0F6CBD?style=for-the-badge)
 ![open](https://img.shields.io/badge/open%20to-collaborate-6C4AB6?style=for-the-badge)
 
 </div>

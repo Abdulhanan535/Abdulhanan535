@@ -6,7 +6,7 @@
 
 **Abdul Hanan — CS hobbyist. I build small things and try to finish them.**
 
-![currently](https://img.shields.io/badge/now-Spare-2E7D32?style=for-the-badge)
+![currently](https://img.shields.io/badge/now-CareSync-2E7D32?style=for-the-badge)
 ![stack](https://img.shields.io/badge/stack-Flutter%20%7C%20Firebase%20%7C%20Python-0F6CBD?style=for-the-badge)
 ![open](https://img.shields.io/badge/open%20to-collaborate-6C4AB6?style=for-the-badge)
 
@@ -19,15 +19,15 @@
 <table>
   <tr>
     <td width="26%" valign="top" align="center">
-      <h3>Spare</h3>
+      <h3><a href="https://github.com/zaynab-raza/CareSync">CareSync</a></h3>
       <img alt="Flutter" src="https://img.shields.io/badge/-Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
     </td>
     <td valign="top">
-      <p><b>A cash-first expense tracker for students.</b> Flutter and Firebase on the client, offline by default, with one insight from a self-hosted <code>llama.cpp</code> server. No bank linking, no calendar-month assumptions.</p>
+      <p><b>A personal healthcare app that keeps medical information in one place.</b> Records, medicine schedules and reminders, appointments and nearby clinics, built in Flutter and matched element-by-element to a Penpot design system. Early alpha: UI only, data layer still to come.</p>
       <p>
-        <img alt="Firebase" src="https://img.shields.io/badge/-Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
         <img alt="Dart" src="https://img.shields.io/badge/-Dart-0175C2?style=flat-square&logo=dart&logoColor=white" />
-        <img alt="FastAPI" src="https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+        <img alt="Penpot" src="https://img.shields.io/badge/-Penpot-000000?style=flat-square&logo=penpot&logoColor=white" />
+        <img alt="Android" src="https://img.shields.io/badge/-Android-3DDC84?style=flat-square&logo=android&logoColor=white" />
       </p>
     </td>
   </tr>

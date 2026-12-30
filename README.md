@@ -1,10 +1,15 @@
 <a href="https://github.com/Abdulhanan535">
-  <img alt="Abdul Hanan" width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=150&section=header&text=ABDUL%20HANAN&fontSize=44&fontColor=ffffff&desc=CS%20HOBBYIST%20%C2%B7%20FLUTTER%20%C2%B7%20LOCAL%20LLMS&descAlignY=76&descAlign=50" />
+  <img alt="Abdul Hanan" width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=150&section=header&text=ABDUL%20HANAN&fontSize=44&fontColor=ffffff&desc=CS%20STUDENT%20%C2%B7%20MINECRAFT%20MODDING%20%C2%B7%20AI%20TOOLING&descAlignY=76&descAlign=50" />
 </a>
 
 <div align="center">
 
-**Abdul Hanan — CS hobbyist. I build small things and try to finish them.**
+**Abdul Hanan — CS student at Air University, Islamabad. I build Minecraft mods, game tooling, and local LLM tooling — and ship them.**
+
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Portfolio-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/collections/Darkknight535/portfolio)
+[![CurseForge](https://img.shields.io/badge/CurseForge-rgojosatoru-F16436?style=for-the-badge&logo=curseforge&logoColor=white)](https://www.curseforge.com/members/rgojosatoru/projects)
+[![Fiverr](https://img.shields.io/badge/Fiverr-4.9%E2%98%85%20%C2%B7%2080%20reviews-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/salim_kashmiri0)
+[![Email](https://img.shields.io/badge/Email-rehanazizabdulhanan%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rehanazizabdulhanan@gmail.com)
 
 ![currently](https://img.shields.io/badge/now-CareSync-2E7D32?style=for-the-badge)
 ![stack](https://img.shields.io/badge/stack-C%2B%2B%20%7C%20Java%20%7C%20C%23-0F6CBD?style=for-the-badge)
@@ -40,8 +45,8 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>swem_addon</h3>
-      <p>A Forge 1.20.1 addon for SWEM horses: daily grooming points, compatibility toggles, and a written testing spec.</p>
+      <h3><a href="https://www.curseforge.com/minecraft/mc-mods/equine-plus">Equine+ — A SWEM Addon</a></h3>
+      <p>Development &amp; textures for a Minecraft Forge addon with <b>100k+ CurseForge downloads</b> — veterinarian systems and realism features for SWEM, RHG and vanilla horse gameplay.</p>
       <p><img alt="Java" src="https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /></p>
     </td>
     <td width="50%" valign="top">
@@ -53,7 +58,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3>AlterEgo</h3>
-      <p>A fast AI roleplay and storytelling interface built with Bun, TypeScript and Preact. Works with any OpenAI-compatible API.</p>
+      <p>A fast AI storytelling and character-dialogue interface built with Bun, TypeScript and Preact. Works with any OpenAI-compatible API.</p>
       <p><img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /></p>
     </td>
     <td width="50%" valign="top">

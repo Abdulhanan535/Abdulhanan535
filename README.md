@@ -45,12 +45,12 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://www.curseforge.com/minecraft/mc-mods/equine-plus">Equine+ — A SWEM Addon</a></h3>
-      <p>Development &amp; textures for a Minecraft Forge addon with <b>100k+ CurseForge downloads</b> — veterinarian systems and realism features for SWEM, RHG and vanilla horse gameplay.</p>
+      <h3><a href="https://www.curseforge.com/minecraft/mc-mods/equine-plus">Equine+ - A SWEM Addon</a></h3>
+      <p>Development &amp; textures for a Minecraft Forge addon with <b>100k+ CurseForge downloads</b> - veterinarian systems and realism features for SWEM, RHG and vanilla horse gameplay.</p>
       <p><img alt="Java" src="https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /></p>
     </td>
     <td width="50%" valign="top">
-      <h3>NewApp — AI Video Automation</h3>
+      <h3>NewApp - AI Video Automation</h3>
       <p>Full-stack ComfyUI automation: FastAPI, Celery, Redis and SQLite behind a React SPA, with drop-in JSON workflow presets.</p>
       <p><img alt="FastAPI" src="https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" /></p>
     </td>
@@ -62,9 +62,9 @@
       <p><img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /></p>
     </td>
     <td width="50%" valign="top">
-      <h3>glm-5.3-reap</h3>
-      <p>An end-to-end pipeline that prunes GLM-5.3-Flash into FP8 on one Jetson AGX Thor, with NVFP4 and GGUF export paths.</p>
-      <p><img alt="CUDA" src="https://img.shields.io/badge/-CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white" /></p>
+      <h3>browser-sim</h3>
+      <p>A C++17 CLI browser session simulator with an LFU cache, navigation history, and trie-based URL autocomplete.</p>
+      <p><img alt="C++" src="https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" /></p>
     </td>
   </tr>
   <tr>
@@ -74,33 +74,21 @@
       <p><img alt="Design" src="https://img.shields.io/badge/-Design-7B68EE?style=flat-square&logo=figma&logoColor=white" /></p>
     </td>
     <td width="50%" valign="top">
-      <h3>ComfyUI-QwenTTS</h3>
-      <p>A ComfyUI node pack for Qwen3-TTS with CustomVoice, VoiceDesign and VoiceClone across CUDA, MPS and CPU.</p>
-      <p><img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" /></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <h3>PC Build Store</h3>
       <p>A Java 17 Swing desktop app for picking components with real-time compatibility filtering, billing and receipts, backed by MariaDB.</p>
       <p><img alt="Java" src="https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>AntColony</h3>
       <p>A Minecraft mod built in MCreator around ant-colony gameplay.</p>
       <p><img alt="Java" src="https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>Drydock</h3>
-      <p>Lightweight static ships for Minecraft Forge 1.20.1 — baked ship entities and walkable decks.</p>
+      <p>Lightweight static ships for Minecraft Forge 1.20.1 - baked ship entities and walkable decks.</p>
       <p><img alt="Java" src="https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Eureka</h3>
-      <p>Archimedes Ships-style vessels for Minecraft, built on Valkyrien Skies 2.</p>
-      <p><img alt="Kotlin" src="https://img.shields.io/badge/-Kotlin-A97BFF?style=flat-square&logo=kotlin&logoColor=white" /></p>
     </td>
   </tr>
   <tr>
